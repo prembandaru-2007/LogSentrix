@@ -22,3 +22,4 @@ This project detects anomalies in system log files using Machine Learning.
 
 ```bash
 pip install -r requirements.txt
+```

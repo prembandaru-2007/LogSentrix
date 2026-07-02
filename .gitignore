@@ -16,3 +16,7 @@ venv/
 .idea/
 
 *.log
+
+# Databases
+*.db
+*.sqlite3
